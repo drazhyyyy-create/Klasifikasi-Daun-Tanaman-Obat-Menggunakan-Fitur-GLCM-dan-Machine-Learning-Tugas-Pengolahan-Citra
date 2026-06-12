@@ -1,1 +1,5 @@
-
+dataset/
+.venv/
+.vscode/
+*.zip
+__pycache__/
